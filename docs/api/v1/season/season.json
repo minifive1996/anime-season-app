@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16T10:37:33.446Z",
+  "generatedAt": "2026-11-23T11:47:04.884Z",
   "source": {
     "name": "AniList GraphQL",
     "endpoint": "https://graphql.anilist.co",
@@ -1208,67 +1208,6 @@
       ]
     },
     {
-      "id": "182206",
-      "title": {
-        "romaji": "Tensei Shitara Slime Datta Ken: Soukai no Namida-hen",
-        "english": "That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea",
-        "native": "劇場版 転生したらスライムだった件 蒼海の涙編"
-      },
-      "image": {
-        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx182206-LcitQfDLsdnC.png",
-        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx182206-LcitQfDLsdnC.png",
-        "banner": ""
-      },
-      "meta": {
-        "format": "MOVIE",
-        "status": "FINISHED",
-        "genres": [
-          "Action",
-          "Adventure",
-          "Comedy",
-          "Fantasy"
-        ],
-        "episodes": 1,
-        "durationMin": 104,
-        "studios": [
-          "8-bit"
-        ],
-        "siteUrl": "https://anilist.co/anime/182206"
-      },
-      "airing": {
-        "startDate": "2026-02-27",
-        "endDate": "2026-02-27",
-        "nextAiringEpisode": null
-      },
-      "description": "Fresh off celebrating Tempest’s founding festival, Rimuru and his companions are summoned to the Sorcerous Dynasty of Thalion, a nation of elves, by its influential empress, Elmesia. But their well-earned rest at her private resort island is cut short when a mysterious girl named Yura shows up, kicking off a new adventure on the endless azure sea..<br><br> (Source: Crunchyroll)",
-      "links": [
-        {
-          "site": "Twitter",
-          "url": "https://x.com/ten_sura_anime",
-          "type": "SOCIAL",
-          "language": "Japanese"
-        },
-        {
-          "site": "Official Site",
-          "url": "https://movie02.ten-sura.com/",
-          "type": "INFO",
-          "language": "Japanese"
-        },
-        {
-          "site": "iQ",
-          "url": "https://www.iq.com/album/2148skkgzn0",
-          "type": "STREAMING",
-          "language": null
-        },
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GMTE00374450/that-time-i-got-reincarnated-as-a-slime-the-movie-tears-of-the-azure-sea",
-          "type": "STREAMING",
-          "language": null
-        }
-      ]
-    },
-    {
       "id": "178005",
       "title": {
         "romaji": "Tamon-kun Ima Docchi!?",
@@ -1329,6 +1268,73 @@
         {
           "site": "YouTube",
           "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JijRmWuTWXJjTIQNOs-hMfO",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Instagram",
+          "url": "https://www.instagram.com/tamon_anime_official/",
+          "type": "SOCIAL",
+          "language": "Japanese"
+        }
+      ]
+    },
+    {
+      "id": "182206",
+      "title": {
+        "romaji": "Tensei Shitara Slime Datta Ken: Soukai no Namida-hen",
+        "english": "That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea",
+        "native": "劇場版 転生したらスライムだった件 蒼海の涙編"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx182206-LcitQfDLsdnC.png",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx182206-LcitQfDLsdnC.png",
+        "banner": ""
+      },
+      "meta": {
+        "format": "MOVIE",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Fantasy"
+        ],
+        "episodes": 1,
+        "durationMin": 104,
+        "studios": [
+          "8-bit"
+        ],
+        "siteUrl": "https://anilist.co/anime/182206"
+      },
+      "airing": {
+        "startDate": "2026-02-27",
+        "endDate": "2026-02-27",
+        "nextAiringEpisode": null
+      },
+      "description": "Fresh off celebrating Tempest’s founding festival, Rimuru and his companions are summoned to the Sorcerous Dynasty of Thalion, a nation of elves, by its influential empress, Elmesia. But their well-earned rest at her private resort island is cut short when a mysterious girl named Yura shows up, kicking off a new adventure on the endless azure sea..<br><br> (Source: Crunchyroll)",
+      "links": [
+        {
+          "site": "Twitter",
+          "url": "https://x.com/ten_sura_anime",
+          "type": "SOCIAL",
+          "language": "Japanese"
+        },
+        {
+          "site": "Official Site",
+          "url": "https://movie02.ten-sura.com/",
+          "type": "INFO",
+          "language": "Japanese"
+        },
+        {
+          "site": "iQ",
+          "url": "https://www.iq.com/album/2148skkgzn0",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GMTE00374450/that-time-i-got-reincarnated-as-a-slime-the-movie-tears-of-the-azure-sea",
           "type": "STREAMING",
           "language": null
         }
@@ -3034,6 +3040,67 @@
       ]
     },
     {
+      "id": "137662",
+      "title": {
+        "romaji": "Fangkai Nage Nüwu",
+        "english": "Release that Witch",
+        "native": "放开那个女巫"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137662-iZigHTc71wi7.png",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx137662-iZigHTc71wi7.png",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy",
+          "Romance"
+        ],
+        "episodes": 8,
+        "durationMin": 22,
+        "studios": [
+          "Thundray"
+        ],
+        "siteUrl": "https://anilist.co/anime/137662"
+      },
+      "airing": {
+        "startDate": "2026-03-03",
+        "endDate": "2026-04-21",
+        "nextAiringEpisode": null
+      },
+      "description": "Roland, a modern man reborn as a prince in the dangerous Border Town, rescues the witches Anna and Nana Pine from the Church. Harnessing their extraordinary powers, he fuses magic and technology to craft weapons, armies, and steam engines to defend his people. As the Demon Moon rises and conspiracies close in on his family, Roland must lead a revolution to protect his allies and reshape the world. <br><br> (Source: Crunchyroll)",
+      "links": [
+        {
+          "site": "Weibo",
+          "url": "https://weibo.com/u/6393867999",
+          "type": "SOCIAL",
+          "language": "Chinese"
+        },
+        {
+          "site": "Tencent Video",
+          "url": "https://v.qq.com/detail/t/mzc0020064ku1qb.html",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00365589/release-that-witch",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/watch?v=JALNW9_87Pw",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
       "id": "181443",
       "title": {
         "romaji": "DARK MOON: Kuro no Tsuki - Tsuki no Saidan",
@@ -3435,6 +3502,60 @@
           "url": "https://www.primevideo.com/detail/0FSMLXL2L0K7XGP9UZ9F7P07NX/",
           "type": "STREAMING",
           "language": null
+        }
+      ]
+    },
+    {
+      "id": "185857",
+      "title": {
+        "romaji": "Xian Wang de Richang Shenghuo 5",
+        "english": "The Daily Life of the Immortal King Season 5",
+        "native": "仙王的日常生活 第五季"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185857-n92z26zypwGh.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185857-n92z26zypwGh.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Fantasy"
+        ],
+        "episodes": 12,
+        "durationMin": 18,
+        "studios": [
+          "Liyu Culture"
+        ],
+        "siteUrl": "https://anilist.co/anime/185857"
+      },
+      "airing": {
+        "startDate": "2025-12-14",
+        "endDate": "2026-02-22",
+        "nextAiringEpisode": null
+      },
+      "description": "Wang Ling, a dry noodle-loving immortal king, now faces his greatest challenge yet! With a novelist dad, a mysterious mom, a brand-new little sister, and the sudden arrival of a powerful little sister, Wang Nuan, the Wang family’s ordinary life is turned upside down. And figuring out how to be a good older brother becomes the latest challenge for the mighty immortal king. Surprisingly, Wang Nuan’s extraordinary power doesn’t shock the Wang family. Wang Ling starts early, teaching his sister to control her immense abilities. But her power catches the attention of the sinister organization Ye Kui and Bai Zhe, a top-tier prisoner from Enchanted Prison. Faced with threats from evil cultivators, Wang Ling makes a decision that defies tradition: he’ll take his sister along to teach these villains a lesson! This season, join the immortal king and his little sister as they dive into a life filled with humor and unexpected adventures!<br><br>(Source: Bilibili)",
+      "links": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GZJH3DJ8E/the-daily-life-of-the-immortal-king",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md23775603",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Weibo",
+          "url": "https://weibo.com/u/6650755820",
+          "type": "SOCIAL",
+          "language": "Chinese"
         }
       ]
     },
@@ -3977,9 +4098,9 @@
         "startDate": "2026-02-01",
         "endDate": null,
         "nextAiringEpisode": {
-          "airingAtEpochSec": 1795303800,
-          "episode": 42,
-          "timeUntilAiringSec": 478347
+          "airingAtEpochSec": 1795908600,
+          "episode": 43,
+          "timeUntilAiringSec": 474176
         }
       },
       "description": "Anna Akechi is a second-year junior high student living in Makoto Mirai Town. On her 14th birthday, she has a chance encounter with a fairy named Pochitan, and a magical pendant caused her to travel back in time from 2027 to 1999! In the Makoto Mirai Town 28 years in the past, Anna meets Mikuru Kobayashi, a girl her age who wants to become a great detective.<br> <br> Meanwhile, people in town are in trouble as their prized possessions are being stolen from under their noses - the cause being a group of Phantom Thieves. To stop them, Anna and Mikuru turn into Precures! Maybe if they solve these mysteries, Anna can find her way back to her own time?<br> <br> (Source: Official Website, translated)",
@@ -4390,6 +4511,40 @@
           "language": "Japanese"
         }
       ]
+    },
+    {
+      "id": "166039",
+      "title": {
+        "romaji": "Terror Man",
+        "english": "",
+        "native": "테러맨"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx166039-HT7Hzg3lE6hW.png",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx166039-HT7Hzg3lE6hW.png",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Psychological"
+        ],
+        "episodes": 8,
+        "durationMin": 29,
+        "studios": [
+          "DR Movie"
+        ],
+        "siteUrl": "https://anilist.co/anime/166039"
+      },
+      "airing": {
+        "startDate": "2026-01-29",
+        "endDate": "2026-01-29",
+        "nextAiringEpisode": null
+      },
+      "description": "Jungwoo Min has a special ability, one that lets him see when a path leads to a misfortune, or disaster. He uses his \"Eyes of Misfortune\" to spot these unfortunate events and stop them. Disguising himself as a terrorist, he begins using his power to save people from certain danger. This leads him to become feared by the people he is looking to save. Soon he discovers that the more he saves others, the unhappier he becomes. Thus unfolds the story of a hero and his struggle between happiness and despair. And the unfortunate reality of saving the world, even while becoming a supposed terrorist...or TERROR MAN! <br><br> (Source: ABLAZE)",
+      "links": []
     },
     {
       "id": "204949",
@@ -4842,6 +4997,60 @@
       ]
     },
     {
+      "id": "198749",
+      "title": {
+        "romaji": "Yi Ren Zhi Xia 6",
+        "english": "The Outcast Season 6",
+        "native": "一人之下 6"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b198749-hb8hWniEYzYy.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b198749-hb8hWniEYzYy.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Drama",
+          "Supernatural"
+        ],
+        "episodes": 26,
+        "durationMin": 25,
+        "studios": [
+          "Qiyuan Yinghua"
+        ],
+        "siteUrl": "https://anilist.co/anime/198749"
+      },
+      "airing": {
+        "startDate": "2026-01-02",
+        "endDate": "2026-06-19",
+        "nextAiringEpisode": null
+      },
+      "description": "The sixth season of <i>Yi Ren Zhi Xia</i>.",
+      "links": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/G63VMXEQY/hitori-no-shita---the-outcast",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Weibo",
+          "url": "https://weibo.com/u/5927750116",
+          "type": "SOCIAL",
+          "language": "Chinese"
+        },
+        {
+          "site": "Tencent Video",
+          "url": "https://v.qq.com/x/cover/mzc00200fobieel/r41002dwwh7.html",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
       "id": "203127",
       "title": {
         "romaji": "Princess Principal: Crown Handler - Chapter 4: Fabulous Platypus",
@@ -4947,6 +5156,67 @@
         {
           "site": "Crunchyroll",
           "url": "https://www.crunchyroll.com/series/G6WEM1V36/theatre-of-darkness-yamishibai",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
+      "id": "205905",
+      "title": {
+        "romaji": "Guangyin Zhi Wai",
+        "english": "Beyond Time's Gaze",
+        "native": "光阴之外"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205905-lbDVh7foIfjt.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx205905-lbDVh7foIfjt.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "episodes": 26,
+        "durationMin": null,
+        "studios": [
+          "Pure Arts",
+          "Passion Paint Animation"
+        ],
+        "siteUrl": "https://anilist.co/anime/205905"
+      },
+      "airing": {
+        "startDate": "2025-12-28",
+        "endDate": "2026-06-13",
+        "nextAiringEpisode": null
+      },
+      "description": "After the cataclysmic destruction of Nanhuang Continent, young Xu Qing, the sole survivor, accidentally obtains a mysterious purple crystal, thus beginning his cultivation journey. <br><br> To survive, he joins the Thunder Squad, experiencing life-or-death battles and forging deep bonds with his teammates. Through trials and tribulations, Xu Qing transforms from a lone wolf into a warrior protecting others, becoming a top expert in the Eight Sects Alliance through his exceptional wisdom and willpower. Facing his nemesis, he resolutely embarks on a journey to uncover the ultimate secrets of the remnants of the divine face in order to protect those around him. <br><br> (Source: Youku, translated)",
+      "links": [
+        {
+          "site": "Weibo",
+          "url": "https://weibo.com/u/8011842383",
+          "type": "SOCIAL",
+          "language": "Chinese"
+        },
+        {
+          "site": "Youku TV",
+          "url": "https://www.youku.tv/v/v_show/id_XNjUxNzA5OTA4MA==.html?",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Youku",
+          "url": "https://v.youku.com/v_show/id_XNjUxNjI2NTI4NA==.html",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLOUUm4xsoaeAB3tKBtGbv2WL7RoPv7mur",
           "type": "STREAMING",
           "language": null
         }
@@ -5186,9 +5456,9 @@
         "startDate": "2025-12-22",
         "endDate": null,
         "nextAiringEpisode": {
-          "airingAtEpochSec": 1794956400,
-          "episode": 46,
-          "timeUntilAiringSec": 130947
+          "airingAtEpochSec": 1795561200,
+          "episode": 47,
+          "timeUntilAiringSec": 126776
         }
       },
       "description": "Shark Meow is an orange tabby kitty who wears a shark suit.<br> A little clumsy and always taking things at their own cozy pace,<br> but every day with their best kitty friends — and the rescued baby kitty, Little Meow —<br> is filled with unexpected little mishaps and sweet adventures.<br><br> A sunny warm spot in the park, the sparkle of the sea,<br> steam rising from freshly roasted sweet potatoes,<br> the fluttery feeling of the first snowfall…<br> These small everyday moments fill their world with warmth and delight. <br><br> You can’t help but smile and think, “So true!”<br> A soft and snuggly kitty anime that brings joy to everyday moments.<br> <br> (Source: QTORY Channel)",
@@ -5220,6 +5490,60 @@
         {
           "site": "YouTube",
           "url": "https://www.youtube.com/playlist?list=PLRj9zPfLhyY2BfhHtx01IzU9UU3Thjrff",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
+      "id": "185870",
+      "title": {
+        "romaji": "Cheng He Titong 2",
+        "english": "How Dare You!? 2nd Season",
+        "native": "成何体统 第2季"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185870-PMMZJDQ7vU2Q.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185870-PMMZJDQ7vU2Q.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Comedy",
+          "Fantasy",
+          "Romance"
+        ],
+        "episodes": 24,
+        "durationMin": 23,
+        "studios": [
+          "Shengying Animation"
+        ],
+        "siteUrl": "https://anilist.co/anime/185870"
+      },
+      "airing": {
+        "startDate": "2026-01-25",
+        "endDate": "2026-06-21",
+        "nextAiringEpisode": null
+      },
+      "description": "Second season of <i>Cheng He Titong</i>.",
+      "links": [
+        {
+          "site": "iQIYI",
+          "url": "https://www.iqiyi.com/v_im6mb751qc.html?vfrm=pcw_album_auto",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Weibo",
+          "url": "https://weibo.com/u/7608458497",
+          "type": "SOCIAL",
+          "language": "Chinese"
+        },
+        {
+          "site": "iQ",
+          "url": "https://www.iq.com/album/how-dare-you-season-2-2026-1f8efhouge5?lang=en_us",
           "type": "STREAMING",
           "language": null
         }
@@ -5290,6 +5614,78 @@
       ]
     },
     {
+      "id": "166443",
+      "title": {
+        "romaji": "Zi Jin: Yu Miao Fang",
+        "english": "Paw & Palaces",
+        "native": "紫禁·御喵房"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx166443-0DPdxpZYHRWk.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx166443-0DPdxpZYHRWk.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "episodes": 16,
+        "durationMin": 20,
+        "studios": [
+          "Colored Pencil Animation"
+        ],
+        "siteUrl": "https://anilist.co/anime/166443"
+      },
+      "airing": {
+        "startDate": "2025-12-03",
+        "endDate": "2026-03-04",
+        "nextAiringEpisode": null
+      },
+      "description": "The Forbidden City is home to six cats with a secret mission: protect the memories held within China’s cultural relics. When the destructive force known as Black Owl threatens Wuhua, the world within those relics, the six guardians enter its realm to fight back. Armed with courage and teamwork, these feline guardians must defeat Black Owl before he erases the history they swore to protect. <br><br>(Source: Crunchyroll)",
+      "links": [
+        {
+          "site": "iQIYI",
+          "url": "https://www.iqiyi.com/a_eyx28fpns9.html",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Weibo",
+          "url": "https://weibo.com/u/5754848811",
+          "type": "SOCIAL",
+          "language": "Chinese"
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLTndXYWs2JgHcUTgqcz0zAqwdGYQijj9S",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Twitter",
+          "url": "https://x.com/nekokeibishitsu",
+          "type": "SOCIAL",
+          "language": "Japanese"
+        },
+        {
+          "site": "Official Site",
+          "url": "https://nekokeibishitsu-anime.com/",
+          "type": "INFO",
+          "language": "Japanese"
+        },
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00374496/paw--palaces",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
       "id": "187375",
       "title": {
         "romaji": "THE IDOLM@STER Million Live!: Itsuka, Mannaka de",
@@ -5331,6 +5727,54 @@
           "site": "Twitter",
           "url": "https://x.com/imasml_765PRO",
           "type": "SOCIAL",
+          "language": null
+        }
+      ]
+    },
+    {
+      "id": "199410",
+      "title": {
+        "romaji": "Ze Tian Ji (2026)",
+        "english": "Way of Choices",
+        "native": "择天记 (2026)"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199410-x60vxUFQxu4x.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199410-x60vxUFQxu4x.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "episodes": 26,
+        "durationMin": null,
+        "studios": [
+          "Shenman Entertainment"
+        ],
+        "siteUrl": "https://anilist.co/anime/199410"
+      },
+      "airing": {
+        "startDate": "2026-01-31",
+        "endDate": "2026-07-11",
+        "nextAiringEpisode": null
+      },
+      "description": "Chen Changsheng, a young man of mysterious origins, is prophesied to die before the age of twenty due to his unique constitution. Determined to defy fate, he follows his master’s orders and travels to the Divine Capital of the human realm with a marriage contract in hand. His goal is to win first place in the highest-level Grand Imperial Examination, thereby earning the right to enter the Tomb of Heavenly Books to study the steles and seek a way to extend his life. In the Divine Capital, the marriage contract draws him into complex power struggles involving the Saintess Xu Yourong. Soon, an even greater crisis emerges: the forces of the demon race begin stirring in secret, plotting to overthrow the human race. Relying on his vast knowledge, Chen Changsheng makes his debut at the Ivy Banquet, then goes on to claim first place in the Grand Imperial Examination, gaining entry to the Tomb of Heavenly Books. There, he not only comprehends profound cultivation techniques but also uncovers a connection between his own origins and a massive conspiracy from years past. After leaving the Tomb of Heavenly Books, Chen Changsheng enters the Zhou Garden secret realm with companions such as Xu Yourong, Luoluo, and Tang Thirty-Six. Inside the Zhou Garden, they clash head-on with the demon race. Chen Changsheng ultimately inherits Zhou Dufu's legacy and uncovers the shocking possibility that he is the Crown Prince Zhaoming. This revelation thrusts him into the eye of the storm…<br><br>(Source: iQ)",
+      "links": [
+        {
+          "site": "iQIYI",
+          "url": "https://www.iqiyi.com/v_11vecvln3vg.html?vfrm=pcw_album_auto",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "iQ",
+          "url": "https://www.iq.com/album/way-of-choices-2026-27gzbsazxn9?lang=en_us",
+          "type": "STREAMING",
           "language": null
         }
       ]
@@ -5397,6 +5841,102 @@
       ]
     },
     {
+      "id": "198706",
+      "title": {
+        "romaji": "Da Zhu Zai 2",
+        "english": "The Great Ruler 2nd Season",
+        "native": "大主宰 第二季"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198706-H4PFRULtM4VH.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx198706-H4PFRULtM4VH.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "RELEASING",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "episodes": 52,
+        "durationMin": 18,
+        "studios": [
+          "Motion Magic"
+        ],
+        "siteUrl": "https://anilist.co/anime/198706"
+      },
+      "airing": {
+        "startDate": "2026-01-09",
+        "endDate": null,
+        "nextAiringEpisode": null
+      },
+      "description": "Second season of <i>Da Zhuzai</i>.<br><br> <i>Note: Includes Episodes 53 - 104.</i>",
+      "links": [
+        {
+          "site": "iQIYI",
+          "url": "https://www.iqiyi.com/v_1d74ab0t9ug.html?vfrm=pcw_album_auto",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
+      "id": "205290",
+      "title": {
+        "romaji": "Jian Lai 2",
+        "english": "Sword of Coming 2nd Season",
+        "native": "剑来 第二季"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b205290-oc3SbEom5g7U.png",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b205290-oc3SbEom5g7U.png",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "episodes": 27,
+        "durationMin": 31,
+        "studios": [
+          "Cloud Art"
+        ],
+        "siteUrl": "https://anilist.co/anime/205290"
+      },
+      "airing": {
+        "startDate": "2025-12-25",
+        "endDate": "2026-06-11",
+        "nextAiringEpisode": null
+      },
+      "description": "The second season of <i>Jian Lai</i>.",
+      "links": [
+        {
+          "site": "Tencent Video",
+          "url": "https://v.qq.com/x/cover/mzc00200xxpsogl/c410193uh9a.html",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLxOs22nkVmnKFrW-eedMgl8N8V_dcqOMm",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "WeTV",
+          "url": "https://wetv.vip/en/album/mlz46dus64wwr4y",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
       "id": "187508",
       "title": {
         "romaji": "Duel Masters LOST: Boukyaku no Taiyou",
@@ -5451,6 +5991,275 @@
       ]
     },
     {
+      "id": "199436",
+      "title": {
+        "romaji": "Shen Kong Bian",
+        "english": "",
+        "native": "深空彼岸"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199436-n2n9CRIeNwtg.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199436-n2n9CRIeNwtg.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "episodes": 26,
+        "durationMin": 19,
+        "studios": [
+          "Motion Magic"
+        ],
+        "siteUrl": "https://anilist.co/anime/199436"
+      },
+      "airing": {
+        "startDate": "2026-01-16",
+        "endDate": "2026-06-26",
+        "nextAiringEpisode": null
+      },
+      "description": "The new art of cultivating immortals with technology is rising, while the old art of cultivating immortals that has been passed down for thousands of years is gradually declining. Wang Xuan, a genius boy of the old art, accidentally joins the mysterious organization Secret Road. He seizes treasures, fights new art, fights immortals, and in a series of thrilling adventures, he peeks into the big secrets hidden in the old art. In order to cope with the huge crisis that is about to come, Wang Xuan does not hesitate to go deep into the universe and challenge the limits of his growth.",
+      "links": [
+        {
+          "site": "Bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md23775236",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Bilibili TV",
+          "url": "https://www.bilibili.tv/en/media/2290484",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLBakWosU0sfh8nFNaKN1cDmYwfXx2nSmn",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
+      "id": "210376",
+      "title": {
+        "romaji": "Huhuan Shaonü Special: Xiang Zuo de Shi Daodi Shi Shenme",
+        "english": "",
+        "native": "呼唤少女特别篇 想做的事到底是什么"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210376-1z3KgIvnh7ky.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx210376-1z3KgIvnh7ky.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "SPECIAL",
+        "status": "FINISHED",
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "episodes": 1,
+        "durationMin": 30,
+        "studios": [
+          "A4works"
+        ],
+        "siteUrl": "https://anilist.co/anime/210376"
+      },
+      "airing": {
+        "startDate": "2026-02-14",
+        "endDate": "2026-02-14",
+        "nextAiringEpisode": null
+      },
+      "description": "",
+      "links": [
+        {
+          "site": "Twitter",
+          "url": "https://x.com/callupgirls_cn",
+          "type": "SOCIAL",
+          "language": "Chinese"
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/watch?v=UKNp4LZpyGw",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Bilibili",
+          "url": "https://www.bilibili.com/video/BV17pcWzUEZz/",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/@CallUpGirls",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Weibo",
+          "url": "https://weibo.com/u/7061989839",
+          "type": "SOCIAL",
+          "language": "Chinese"
+        }
+      ]
+    },
+    {
+      "id": "195877",
+      "title": {
+        "romaji": "Bai Lian Cheng Shen 3",
+        "english": "Apotheosis 3",
+        "native": "百炼成神3"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195877-8ZwkzV0zsJI9.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx195877-8ZwkzV0zsJI9.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "episodes": 26,
+        "durationMin": null,
+        "studios": [
+          "Qingxiang"
+        ],
+        "siteUrl": "https://anilist.co/anime/195877"
+      },
+      "airing": {
+        "startDate": "2025-12-09",
+        "endDate": "2026-05-26",
+        "nextAiringEpisode": null
+      },
+      "description": "Third season of <i>Bai Lian Cheng Shen</i>.",
+      "links": [
+        {
+          "site": "Youku",
+          "url": "https://v.youku.com/v_show/id_XNjUwNTQyNDA3Ng==.html?s=ecbe8f3c3fb94b8496ad",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
+      "id": "204394",
+      "title": {
+        "romaji": "You Shou Yan 5",
+        "english": "Fabulous Beasts 5",
+        "native": "有兽焉 第五季"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204394-kwMsvF7s2bN8.png",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b204394-kwMsvF7s2bN8.png",
+        "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204394-EranZeYrUVDj.jpg"
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Comedy",
+          "Fantasy",
+          "Slice of Life"
+        ],
+        "episodes": 12,
+        "durationMin": 7,
+        "studios": [
+          "FENZ"
+        ],
+        "siteUrl": "https://anilist.co/anime/204394"
+      },
+      "airing": {
+        "startDate": "2026-02-20",
+        "endDate": "2026-05-01",
+        "nextAiringEpisode": null
+      },
+      "description": "The fifth season of <i>You Shou Yan</i>.",
+      "links": [
+        {
+          "site": "Bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md28235647",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLBakWosU0sfj_-XZSlGy-IOnDNplD3Ttj",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Weibo",
+          "url": "https://weibo.com/u/3058754737",
+          "type": "SOCIAL",
+          "language": "Chinese"
+        },
+        {
+          "site": "Bilibili TV",
+          "url": "https://www.bilibili.tv/en/media/2290345",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
+      "id": "206358",
+      "title": {
+        "romaji": "Xiuluo Wushen 2",
+        "english": "",
+        "native": "修罗武神 第2季"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206358-MEdGLf5VlSk9.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206358-MEdGLf5VlSk9.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "episodes": 16,
+        "durationMin": 20,
+        "studios": [
+          "Tang Kirin Culture"
+        ],
+        "siteUrl": "https://anilist.co/anime/206358"
+      },
+      "airing": {
+        "startDate": "2026-02-24",
+        "endDate": "2026-03-31",
+        "nextAiringEpisode": null
+      },
+      "description": "The second season of <i>Xiuluo Wushen</i>.",
+      "links": [
+        {
+          "site": "Tencent Video",
+          "url": "https://v.qq.com/x/cover/mzc0020090lsppd/c41018pjyuq.html",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "WeTV",
+          "url": "https://wetv.vip/en/album/cqj1a9xn4z3sepl",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
       "id": "203148",
       "title": {
         "romaji": "Hoppe-chan: Sun Oukoku to Kuro Hoppe-dan no Himitsu",
@@ -5494,6 +6303,158 @@
           "url": "https://x.com/hoppechan_pj",
           "type": "SOCIAL",
           "language": "Japanese"
+        }
+      ]
+    },
+    {
+      "id": "155304",
+      "title": {
+        "romaji": "Xiuxianzhe Dazhan Chaonengli",
+        "english": "",
+        "native": "修仙者大战超能力"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx155304-GfwKaMnqHMYM.png",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx155304-GfwKaMnqHMYM.png",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "episodes": 40,
+        "durationMin": null,
+        "studios": [
+          "Ruo Hong Culture"
+        ],
+        "siteUrl": "https://anilist.co/anime/155304"
+      },
+      "airing": {
+        "startDate": "2026-02-14",
+        "endDate": "2026-05-05",
+        "nextAiringEpisode": null
+      },
+      "description": "The modern world is a stage for superheroes, or should we say it was, until the Master of Heavenly God Sect accidentally appeared in NY City. Everything will be different from now on. The game is on but the rules are going to change. One by one, the superheroes are defeated by this strange \"young\" man. Who is this mysterious cultivator? Is he the biggest villain in centuries or an invincible savior in the new era... <br><br> (Source: MangaToon)",
+      "links": [
+        {
+          "site": "Youku",
+          "url": "https://list.youku.com/show/id_becdecb60f7b4c288fd9",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Tencent Video",
+          "url": "https://v.qq.com/x/cover/mzc00200kuvh1n0/o4101w1ydim.html",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
+      "id": "206895",
+      "title": {
+        "romaji": "Shishang Zui Qiang Lian Ti Lao Zu",
+        "english": "The Supreme Body Refining Master",
+        "native": "史上最强炼体老祖"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206895-t9e8ggevt8Mf.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206895-t9e8ggevt8Mf.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "episodes": 40,
+        "durationMin": 11,
+        "studios": [],
+        "siteUrl": "https://anilist.co/anime/206895"
+      },
+      "airing": {
+        "startDate": "2026-01-26",
+        "endDate": "2026-05-18",
+        "nextAiringEpisode": null
+      },
+      "description": "Ye Cangxuan, a supreme cultivator of the Body Refining Realm, was once invincible in the mortal world. He easily passed the Ascension Trial and ascended to the Immortal World. There, he learned that his homeland—the Nine Skies Continent—was on the brink of destruction. Without hesitation, Ye Cangxuan chose to return. At the same time, the Six Sects were collapsing. Demons and devils from the Outer Lands were poised to invade, and their spies had already infiltrated the Nine Skies Continent. Determined to change his homeland's fate, Ye Cangxuan embarked on a grueling quest. He reunited the Six Sects, broke into the Barbaric Wastes, wiped out demons and devils, and challenged the immortals themselves. In the end, he stood against the Sky itself.<br><br>(Source: Youku TV)",
+      "links": [
+        {
+          "site": "Youku",
+          "url": "https://v.youku.com/v_show/id_XNjUyMTA1NTQ2NA==.html",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Youku TV",
+          "url": "https://www.youku.tv/v/v_show/id_XNjUyMTQzNjA0MA==.html",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLQXpxE9saH81frWhQqAlxWKVyZMPy8p6g",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
+      "id": "199366",
+      "title": {
+        "romaji": "Zhongguo Qitan 2",
+        "english": "",
+        "native": "中国奇谭2"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199366-kDYRciUDvKK9.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199366-kDYRciUDvKK9.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Fantasy"
+        ],
+        "episodes": 9,
+        "durationMin": 15,
+        "studios": [
+          "Shanghai Animation Film Studio"
+        ],
+        "siteUrl": "https://anilist.co/anime/199366"
+      },
+      "airing": {
+        "startDate": "2026-01-01",
+        "endDate": "2026-02-19",
+        "nextAiringEpisode": null
+      },
+      "description": "The second season of <i>Zhongguo Qitan</i>. <br><br> A collection of 9 short movies about Chinese folklore \"monsters\".",
+      "links": [
+        {
+          "site": "Official Site",
+          "url": "https://bangumi.tv/subject/423036",
+          "type": "INFO",
+          "language": "Chinese"
+        },
+        {
+          "site": "Bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md23776068",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Weibo",
+          "url": "https://weibo.com/u/7783371000",
+          "type": "SOCIAL",
+          "language": "Chinese"
         }
       ]
     },
@@ -5558,6 +6519,95 @@
           "url": "https://x.com/sukima_anime",
           "type": "SOCIAL",
           "language": "Japanese"
+        }
+      ]
+    },
+    {
+      "id": "213663",
+      "title": {
+        "romaji": "Cang Yuan Tu Qianzhuan: Dongning Fu de Xiatian",
+        "english": "",
+        "native": "沧元图前传 东宁府的夏天"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213663-97K7V8EpIlcA.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213663-97K7V8EpIlcA.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "episodes": 3,
+        "durationMin": 22,
+        "studios": [
+          "Shenman Entertainment"
+        ],
+        "siteUrl": "https://anilist.co/anime/213663"
+      },
+      "airing": {
+        "startDate": "2026-03-13",
+        "endDate": "2026-03-27",
+        "nextAiringEpisode": null
+      },
+      "description": "When disaster strikes, how can we sincerely awaken the phoenix?<br><br> (Source: Douban, translated)<br><br> <i>Note: Episodes 67-69 of Cang Yuan Tu.</i>",
+      "links": [
+        {
+          "site": "Youku",
+          "url": "https://v.youku.com/v_show/id_XNjQ5NDkzMjk4MA==.html?s=adaec02f09f9469ab8d8",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
+      "id": "155331",
+      "title": {
+        "romaji": "Long Po Jiutian",
+        "english": "Dragon's Triumph in the Celestial Realm",
+        "native": "龙破九天"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx155331-nBa0m6dF7fzz.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx155331-nBa0m6dF7fzz.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Fantasy"
+        ],
+        "episodes": 40,
+        "durationMin": null,
+        "studios": [
+          "Dancing CG Studio"
+        ],
+        "siteUrl": "https://anilist.co/anime/155331"
+      },
+      "airing": {
+        "startDate": "2026-02-11",
+        "endDate": "2026-06-03",
+        "nextAiringEpisode": null
+      },
+      "description": "The story unfolds in a fantastical martial arts world where ordinary people can unleash their mental and physical potential through continuous martial arts practice and internal energy cultivation. The protagonist, Lin Chen, is an ordinary martial artist of humble origins who strives for the pinnacle of skill. After experiencing injustice, his anger triggers his inner mental potential, entering a state of \"Mind Awareness\" similar to a quantum effect. However, this also allows him to witness the terrible danger his family faces in the future. Therefore, to protect his family and loved ones from fatal harm and to investigate the mystery of his father's disappearance, Lin Chen uses a mysterious list as a clue to uncover the truth behind everything, engaging in a perilous and arduous struggle against evil forces, thus weaving a legendary and moving tale<br><br>(Source: Youku, translated)",
+      "links": [
+        {
+          "site": "Youku TV",
+          "url": "https://www.youku.tv/v/v_show/id_XNjQzNjUwNjkyOA==.html?",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Youku",
+          "url": "https://v.youku.com/v_show/id_XNjUxNDMxMDQwOA==.html?s=babc1fef14f84645abf4",
+          "type": "STREAMING",
+          "language": null
         }
       ]
     },
@@ -5655,6 +6705,53 @@
       ]
     },
     {
+      "id": "208064",
+      "title": {
+        "romaji": "Tang Zhi Zhi Yi",
+        "english": "Tang Zhi's Strange Tales",
+        "native": "汤直志异"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208064-DpClKq6sMzhC.png",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx208064-DpClKq6sMzhC.png",
+        "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/208064-I5bWldsHj4V7.jpg"
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Adventure",
+          "Fantasy"
+        ],
+        "episodes": 26,
+        "durationMin": 7,
+        "studios": [
+          "Panda Tower Studio"
+        ],
+        "siteUrl": "https://anilist.co/anime/208064"
+      },
+      "airing": {
+        "startDate": "2026-02-02",
+        "endDate": "2026-07-13",
+        "nextAiringEpisode": null
+      },
+      "description": "A chance encounter between young Tang Zhi and a dragon maiden unexpectedly awakened his \"Heavenly Eye\"—allowing him to see gods and spirits roaming the mortal realm. These unique eyes led him into a world that coexisted with the mundane. Through unforgettable experiences, Tang Zhi made friends with all sorts of people and experienced laughter and warmth in seemingly ordinary yet subtly wondrous daily moments. An ordinary scholar, encountering and accompanying a group of gods and spirits with diverse personalities amidst the everyday life of the mortal world—this story of adventure, friendship, and growth is slowly unfolding.<br><br>(Source: Bangumi, translated)",
+      "links": [
+        {
+          "site": "Weibo",
+          "url": "https://weibo.com/u/8232756078",
+          "type": "SOCIAL",
+          "language": "Chinese"
+        },
+        {
+          "site": "Official Site",
+          "url": "https://www.mgtv.com/h/824637.html",
+          "type": "INFO",
+          "language": "Chinese"
+        }
+      ]
+    },
+    {
       "id": "203472",
       "title": {
         "romaji": "Himitsu Kessha Taka no Tsume XX",
@@ -5725,6 +6822,37 @@
       ]
     },
     {
+      "id": "206856",
+      "title": {
+        "romaji": "Sinbi Apateu 10-junyeon Geugjangpan: Han Beon Deo, Sohwan",
+        "english": "",
+        "native": "신비아파트 10주년 극장판: 한 번 더, 소환"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b206856-K3T38n8LQJRh.png",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b206856-K3T38n8LQJRh.png",
+        "banner": ""
+      },
+      "meta": {
+        "format": "MOVIE",
+        "status": "FINISHED",
+        "genres": [
+          "Fantasy"
+        ],
+        "episodes": 1,
+        "durationMin": 86,
+        "studios": [],
+        "siteUrl": "https://anilist.co/anime/206856"
+      },
+      "airing": {
+        "startDate": "2026-01-14",
+        "endDate": "2026-01-14",
+        "nextAiringEpisode": null
+      },
+      "description": "",
+      "links": []
+    },
+    {
       "id": "213928",
       "title": {
         "romaji": "Han ye Deng Zhu",
@@ -5754,6 +6882,112 @@
         "nextAiringEpisode": null
       },
       "description": "The future. Winter. Space travel is no longer a dream. A once-thriving film studio faces bankruptcy. The enormous compound, with structures ranging from the Great Sphinx of Giza to the Forbidden City, is now completely covered in snow and stripped of its former glory. Zha, a lonely janitor, tends to this forgotten place, with only a cat that used to perform in films for company. Running out of money, the studio owner gives him a VR headset as partial compensation. Zha is immediately drawn into the virtual world and embarks on a romantic journey with a female player who invites him on a trip to the moon. Meanwhile, the studio, which is about to close permanently, is temporarily brought back to life when a film crew arrives to shoot an alien invasion movie on the expansive backlot – with the studio’s actual destruction slated to be shot as the movie’s final showdown. <br><br> (Source: Berlinale Film Festival)",
+      "links": []
+    },
+    {
+      "id": "208065",
+      "title": {
+        "romaji": "Lele Bianlidian",
+        "english": "",
+        "native": "乐乐便利店"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208065-eryEusVwlDgg.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx208065-eryEusVwlDgg.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Fantasy",
+          "Slice of Life"
+        ],
+        "episodes": 10,
+        "durationMin": 10,
+        "studios": [
+          "Sharefun Studio"
+        ],
+        "siteUrl": "https://anilist.co/anime/208065"
+      },
+      "airing": {
+        "startDate": "2026-02-04",
+        "endDate": "2026-04-01",
+        "nextAiringEpisode": null
+      },
+      "description": "Lele, a white dog, and Xiaoliang, a gray one-eyed cat, run a struggling convenience store. Besides selling goods, they also take on commissions to earn money. The story follows Lele and Xiaoliang as they complete various tasks, experiencing a series of small adventures together—stories about courage, understanding, and learning how to love and be loved.<br><br>(Source: Bilibili, translated)",
+      "links": [
+        {
+          "site": "Bilibili",
+          "url": "https://www.bilibili.com/bangumi/media/md290214238",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
+      "id": "204626",
+      "title": {
+        "romaji": "Metal Cardbot W",
+        "english": "",
+        "native": "메탈카드봇W"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204626-10qFDFi7WajG.png",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b204626-10qFDFi7WajG.png",
+        "banner": ""
+      },
+      "meta": {
+        "format": "TV_SHORT",
+        "status": "FINISHED",
+        "genres": [],
+        "episodes": 26,
+        "durationMin": 12,
+        "studios": [
+          "SAMG Animation"
+        ],
+        "siteUrl": "https://anilist.co/anime/204626"
+      },
+      "airing": {
+        "startDate": "2025-12-04",
+        "endDate": "2026-07-09",
+        "nextAiringEpisode": null
+      },
+      "description": "Shining friendship and strong claws! Metal Cardbot W! <br><br> After the Speranza incident, humans and Metal Cardbots began to coexist on Earth. Jun, a boy chosen by the Metal Breath, and his partner Blue Cop discovered a way for humans and Metal Cardbots to coexist. Then one day, a \"Wild Cardbot\" appears, holding a 60 million year secret. <br><br> Now, a new encounter begins to shake the world. <br><br> (Source: Metal Cardbot Wiki)",
+      "links": []
+    },
+    {
+      "id": "207363",
+      "title": {
+        "romaji": "Xi Yangyang Yu Hui Tailang: Gu Guguai Jie You Guguai",
+        "english": "",
+        "native": "喜羊羊与灰太狼之古古怪界有古怪"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207363-d8cO1dtSYxV7.png",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx207363-d8cO1dtSYxV7.png",
+        "banner": ""
+      },
+      "meta": {
+        "format": "TV",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Comedy"
+        ],
+        "episodes": 60,
+        "durationMin": 15,
+        "studios": [
+          "Creative Power Entertaining"
+        ],
+        "siteUrl": "https://anilist.co/anime/207363"
+      },
+      "airing": {
+        "startDate": "2026-01-23",
+        "endDate": "2026-02-06",
+        "nextAiringEpisode": null
+      },
+      "description": "The thirty-second season of <i>Xi Yangyang Yu Hui Tailang</i>.",
       "links": []
     }
   ]
