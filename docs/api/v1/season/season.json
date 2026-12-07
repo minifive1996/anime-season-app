@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:55:51.016Z",
+  "generatedAt": "2026-12-07T12:39:50.024Z",
   "source": {
     "name": "AniList GraphQL",
     "endpoint": "https://graphql.anilist.co",
@@ -159,6 +159,12 @@
         {
           "site": "YouTube",
           "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl10YPPR7qDsVf10wZfYnIMK",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Niconico Video",
+          "url": "https://www.nicovideo.jp/series/541614",
           "type": "STREAMING",
           "language": null
         }
@@ -1467,6 +1473,77 @@
       ]
     },
     {
+      "id": "191205",
+      "title": {
+        "romaji": "Okiraku Ryoushu no Tanoshii Ryouchi Bouei: Seisan-kei Majutsu de Na mo na Kimura wo Saikyou no Jousai Toshi ni",
+        "english": "Easygoing Territory Defense by the Optimistic Lord",
+        "native": "お気楽領主の楽しい領地防衛～生産系魔術で名もなき村を最強の城塞都市に～"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191205-ALhucRyrwOW1.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx191205-ALhucRyrwOW1.jpg",
+        "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/191205-1ZMdtwrP4ClU.jpg"
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Adventure",
+          "Fantasy"
+        ],
+        "episodes": 12,
+        "durationMin": 24,
+        "studios": [
+          "NAZ"
+        ],
+        "siteUrl": "https://anilist.co/anime/191205"
+      },
+      "airing": {
+        "startDate": "2026-01-07",
+        "endDate": "2026-03-25",
+        "nextAiringEpisode": null
+      },
+      "description": "Van, fourth son of a marquis, is just a toddler when he realizes he’s been reincarnated. Thanks to his literal lifetime of knowledge, he’s raised as a child prodigy—until his production magic manifests, and it’s the last thing his snooty mage family wants to see! His disappointed father banishes him to a podunk town on the verge of collapse, yet Van can only see the place’s potential. Can our hero’s bastion of battlements build a better life than battle magic ever could?! <br><br> (Source: Crunchyroll)",
+      "links": [
+        {
+          "site": "Official Site",
+          "url": "https://okiraku-ryousyu-anime.jp/",
+          "type": "INFO",
+          "language": "Japanese"
+        },
+        {
+          "site": "Twitter",
+          "url": "https://x.com/okiraku_anime",
+          "type": "SOCIAL",
+          "language": "Japanese"
+        },
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00365565/easygoing-territory-defense-by-the-optimistic-lord",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Bilibili TV",
+          "url": "https://www.bilibili.tv/en/media/2288556",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "iQ",
+          "url": "https://www.iq.com/album/14p5qniiqvd",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3oMlnB7bBRbcdnIbrj9wNv",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
       "id": "195322",
       "title": {
         "romaji": "Vigilante: Boku no Hero Academia ILLEGALS 2nd Season",
@@ -1546,77 +1623,6 @@
         {
           "site": "YouTube",
           "url": "https://www.youtube.com/playlist?list=PLxSscENEp7Ji6xNpTPVde69l-VVcWyhVR",
-          "type": "STREAMING",
-          "language": null
-        }
-      ]
-    },
-    {
-      "id": "191205",
-      "title": {
-        "romaji": "Okiraku Ryoushu no Tanoshii Ryouchi Bouei: Seisan-kei Majutsu de Na mo na Kimura wo Saikyou no Jousai Toshi ni",
-        "english": "Easygoing Territory Defense by the Optimistic Lord",
-        "native": "お気楽領主の楽しい領地防衛～生産系魔術で名もなき村を最強の城塞都市に～"
-      },
-      "image": {
-        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191205-ALhucRyrwOW1.jpg",
-        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx191205-ALhucRyrwOW1.jpg",
-        "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/191205-1ZMdtwrP4ClU.jpg"
-      },
-      "meta": {
-        "format": "ONA",
-        "status": "FINISHED",
-        "genres": [
-          "Adventure",
-          "Fantasy"
-        ],
-        "episodes": 12,
-        "durationMin": 24,
-        "studios": [
-          "NAZ"
-        ],
-        "siteUrl": "https://anilist.co/anime/191205"
-      },
-      "airing": {
-        "startDate": "2026-01-07",
-        "endDate": "2026-03-25",
-        "nextAiringEpisode": null
-      },
-      "description": "Van, fourth son of a marquis, is just a toddler when he realizes he’s been reincarnated. Thanks to his literal lifetime of knowledge, he’s raised as a child prodigy—until his production magic manifests, and it’s the last thing his snooty mage family wants to see! His disappointed father banishes him to a podunk town on the verge of collapse, yet Van can only see the place’s potential. Can our hero’s bastion of battlements build a better life than battle magic ever could?! <br><br> (Source: Crunchyroll)",
-      "links": [
-        {
-          "site": "Official Site",
-          "url": "https://okiraku-ryousyu-anime.jp/",
-          "type": "INFO",
-          "language": "Japanese"
-        },
-        {
-          "site": "Twitter",
-          "url": "https://x.com/okiraku_anime",
-          "type": "SOCIAL",
-          "language": "Japanese"
-        },
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00365565/easygoing-territory-defense-by-the-optimistic-lord",
-          "type": "STREAMING",
-          "language": null
-        },
-        {
-          "site": "Bilibili TV",
-          "url": "https://www.bilibili.tv/en/media/2288556",
-          "type": "STREAMING",
-          "language": null
-        },
-        {
-          "site": "iQ",
-          "url": "https://www.iq.com/album/14p5qniiqvd",
-          "type": "STREAMING",
-          "language": null
-        },
-        {
-          "site": "YouTube",
-          "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3oMlnB7bBRbcdnIbrj9wNv",
           "type": "STREAMING",
           "language": null
         }
@@ -2545,60 +2551,6 @@
       ]
     },
     {
-      "id": "194028",
-      "title": {
-        "romaji": "Kirei ni Shitemoraemasu ka.",
-        "english": "Wash It All Away",
-        "native": "綺麗にしてもらえますか。"
-      },
-      "image": {
-        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194028-ASKnzjS1ily7.jpg",
-        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx194028-ASKnzjS1ily7.jpg",
-        "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/194028-14qoZ1HN4b2j.jpg"
-      },
-      "meta": {
-        "format": "TV",
-        "status": "FINISHED",
-        "genres": [
-          "Comedy",
-          "Romance",
-          "Slice of Life"
-        ],
-        "episodes": 12,
-        "durationMin": 24,
-        "studios": [
-          "Okuruto Noboru"
-        ],
-        "siteUrl": "https://anilist.co/anime/194028"
-      },
-      "airing": {
-        "startDate": "2026-01-05",
-        "endDate": "2026-03-23",
-        "nextAiringEpisode": null
-      },
-      "description": "For the past two years, cheerful and hardworking Kinme Wakana has run a small laundry shop in the seaside hot springs town of Atami. As she goes about her quiet days, Wakana finds herself drawn into the bittersweet, heartwarming stories of the people around her. <br><br> (Source: Crunchyroll)",
-      "links": [
-        {
-          "site": "Official Site",
-          "url": "https://kinishite.com/",
-          "type": "INFO",
-          "language": "Japanese"
-        },
-        {
-          "site": "Twitter",
-          "url": "https://x.com/kinishite_anime",
-          "type": "SOCIAL",
-          "language": "Japanese"
-        },
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00365775/wash-it-all-away",
-          "type": "STREAMING",
-          "language": null
-        }
-      ]
-    },
-    {
       "id": "199112",
       "title": {
         "romaji": "Watashi ga Koibito ni Nareru Wake Nai jan, Muri Muri! (※Muri ja Nakatta!?): Next Shine!",
@@ -2658,6 +2610,60 @@
         {
           "site": "Amazon Prime Video",
           "url": "https://www.amazon.com/gp/video/detail/B0GGTPR5Z2/",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
+      "id": "194028",
+      "title": {
+        "romaji": "Kirei ni Shitemoraemasu ka.",
+        "english": "Wash It All Away",
+        "native": "綺麗にしてもらえますか。"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194028-ASKnzjS1ily7.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx194028-ASKnzjS1ily7.jpg",
+        "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/194028-14qoZ1HN4b2j.jpg"
+      },
+      "meta": {
+        "format": "TV",
+        "status": "FINISHED",
+        "genres": [
+          "Comedy",
+          "Romance",
+          "Slice of Life"
+        ],
+        "episodes": 12,
+        "durationMin": 24,
+        "studios": [
+          "Okuruto Noboru"
+        ],
+        "siteUrl": "https://anilist.co/anime/194028"
+      },
+      "airing": {
+        "startDate": "2026-01-05",
+        "endDate": "2026-03-23",
+        "nextAiringEpisode": null
+      },
+      "description": "For the past two years, cheerful and hardworking Kinme Wakana has run a small laundry shop in the seaside hot springs town of Atami. As she goes about her quiet days, Wakana finds herself drawn into the bittersweet, heartwarming stories of the people around her. <br><br> (Source: Crunchyroll)",
+      "links": [
+        {
+          "site": "Official Site",
+          "url": "https://kinishite.com/",
+          "type": "INFO",
+          "language": "Japanese"
+        },
+        {
+          "site": "Twitter",
+          "url": "https://x.com/kinishite_anime",
+          "type": "SOCIAL",
+          "language": "Japanese"
+        },
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00365775/wash-it-all-away",
           "type": "STREAMING",
           "language": null
         }
@@ -4098,9 +4104,9 @@
         "startDate": "2026-02-01",
         "endDate": null,
         "nextAiringEpisode": {
-          "airingAtEpochSec": 1796513400,
-          "episode": 44,
-          "timeUntilAiringSec": 470050
+          "airingAtEpochSec": 1797118200,
+          "episode": 45,
+          "timeUntilAiringSec": 471011
         }
       },
       "description": "Anna Akechi is a second-year junior high student living in Makoto Mirai Town. On her 14th birthday, she has a chance encounter with a fairy named Pochitan, and a magical pendant caused her to travel back in time from 2027 to 1999! In the Makoto Mirai Town 28 years in the past, Anna meets Mikuru Kobayashi, a girl her age who wants to become a great detective.<br> <br> Meanwhile, people in town are in trouble as their prized possessions are being stolen from under their noses - the cause being a group of Phantom Thieves. To stop them, Anna and Mikuru turn into Precures! Maybe if they solve these mysteries, Anna can find her way back to her own time?<br> <br> (Source: Official Website, translated)",
@@ -5502,9 +5508,9 @@
         "startDate": "2025-12-22",
         "endDate": null,
         "nextAiringEpisode": {
-          "airingAtEpochSec": 1796166000,
-          "episode": 48,
-          "timeUntilAiringSec": 122650
+          "airingAtEpochSec": 1796770800,
+          "episode": 49,
+          "timeUntilAiringSec": 123611
         }
       },
       "description": "Shark Meow is an orange tabby kitty who wears a shark suit.<br> A little clumsy and always taking things at their own cozy pace,<br> but every day with their best kitty friends — and the rescued baby kitty, Little Meow —<br> is filled with unexpected little mishaps and sweet adventures.<br><br> A sunny warm spot in the park, the sparkle of the sea,<br> steam rising from freshly roasted sweet potatoes,<br> the fluttery feeling of the first snowfall…<br> These small everyday moments fill their world with warmth and delight. <br><br> You can’t help but smile and think, “So true!”<br> A soft and snuggly kitty anime that brings joy to everyday moments.<br> <br> (Source: QTORY Channel)",
@@ -5536,60 +5542,6 @@
         {
           "site": "YouTube",
           "url": "https://www.youtube.com/playlist?list=PLRj9zPfLhyY2BfhHtx01IzU9UU3Thjrff",
-          "type": "STREAMING",
-          "language": null
-        }
-      ]
-    },
-    {
-      "id": "185870",
-      "title": {
-        "romaji": "Cheng He Titong 2",
-        "english": "How Dare You!? 2nd Season",
-        "native": "成何体统 第2季"
-      },
-      "image": {
-        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185870-PMMZJDQ7vU2Q.jpg",
-        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185870-PMMZJDQ7vU2Q.jpg",
-        "banner": ""
-      },
-      "meta": {
-        "format": "ONA",
-        "status": "FINISHED",
-        "genres": [
-          "Comedy",
-          "Fantasy",
-          "Romance"
-        ],
-        "episodes": 24,
-        "durationMin": 23,
-        "studios": [
-          "Shengying Animation"
-        ],
-        "siteUrl": "https://anilist.co/anime/185870"
-      },
-      "airing": {
-        "startDate": "2026-01-25",
-        "endDate": "2026-06-21",
-        "nextAiringEpisode": null
-      },
-      "description": "Second season of <i>Cheng He Titong</i>.",
-      "links": [
-        {
-          "site": "iQIYI",
-          "url": "https://www.iqiyi.com/v_im6mb751qc.html?vfrm=pcw_album_auto",
-          "type": "STREAMING",
-          "language": null
-        },
-        {
-          "site": "Weibo",
-          "url": "https://weibo.com/u/7608458497",
-          "type": "SOCIAL",
-          "language": "Chinese"
-        },
-        {
-          "site": "iQ",
-          "url": "https://www.iq.com/album/how-dare-you-season-2-2026-1f8efhouge5?lang=en_us",
           "type": "STREAMING",
           "language": null
         }
@@ -5662,6 +5614,60 @@
         {
           "site": "Crunchyroll",
           "url": "https://www.crunchyroll.com/series/GT00374496/paw--palaces",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
+      "id": "185870",
+      "title": {
+        "romaji": "Cheng He Titong 2",
+        "english": "How Dare You!? 2nd Season",
+        "native": "成何体统 第2季"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185870-PMMZJDQ7vU2Q.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185870-PMMZJDQ7vU2Q.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Comedy",
+          "Fantasy",
+          "Romance"
+        ],
+        "episodes": 24,
+        "durationMin": 23,
+        "studios": [
+          "Shengying Animation"
+        ],
+        "siteUrl": "https://anilist.co/anime/185870"
+      },
+      "airing": {
+        "startDate": "2026-01-25",
+        "endDate": "2026-06-21",
+        "nextAiringEpisode": null
+      },
+      "description": "Second season of <i>Cheng He Titong</i>.",
+      "links": [
+        {
+          "site": "iQIYI",
+          "url": "https://www.iqiyi.com/v_im6mb751qc.html?vfrm=pcw_album_auto",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Weibo",
+          "url": "https://weibo.com/u/7608458497",
+          "type": "SOCIAL",
+          "language": "Chinese"
+        },
+        {
+          "site": "iQ",
+          "url": "https://www.iq.com/album/how-dare-you-season-2-2026-1f8efhouge5?lang=en_us",
           "type": "STREAMING",
           "language": null
         }
@@ -6591,6 +6597,48 @@
       ]
     },
     {
+      "id": "213663",
+      "title": {
+        "romaji": "Cang Yuan Tu Qianzhuan: Dongning Fu de Xiatian",
+        "english": "",
+        "native": "沧元图前传 东宁府的夏天"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213663-97K7V8EpIlcA.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213663-97K7V8EpIlcA.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "episodes": 3,
+        "durationMin": 22,
+        "studios": [
+          "Shenman Entertainment"
+        ],
+        "siteUrl": "https://anilist.co/anime/213663"
+      },
+      "airing": {
+        "startDate": "2026-03-13",
+        "endDate": "2026-03-27",
+        "nextAiringEpisode": null
+      },
+      "description": "When disaster strikes, how can we sincerely awaken the phoenix?<br><br> (Source: Douban, translated)<br><br> <i>Note: Episodes 67-69 of Cang Yuan Tu.</i>",
+      "links": [
+        {
+          "site": "Youku",
+          "url": "https://v.youku.com/v_show/id_XNjQ5NDkzMjk4MA==.html?s=adaec02f09f9469ab8d8",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
       "id": "205676",
       "title": {
         "romaji": "Black Jack Yanen",
@@ -6703,88 +6751,6 @@
       ]
     },
     {
-      "id": "213663",
-      "title": {
-        "romaji": "Cang Yuan Tu Qianzhuan: Dongning Fu de Xiatian",
-        "english": "",
-        "native": "沧元图前传 东宁府的夏天"
-      },
-      "image": {
-        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213663-97K7V8EpIlcA.jpg",
-        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213663-97K7V8EpIlcA.jpg",
-        "banner": ""
-      },
-      "meta": {
-        "format": "ONA",
-        "status": "FINISHED",
-        "genres": [
-          "Action",
-          "Adventure",
-          "Fantasy"
-        ],
-        "episodes": 3,
-        "durationMin": 22,
-        "studios": [
-          "Shenman Entertainment"
-        ],
-        "siteUrl": "https://anilist.co/anime/213663"
-      },
-      "airing": {
-        "startDate": "2026-03-13",
-        "endDate": "2026-03-27",
-        "nextAiringEpisode": null
-      },
-      "description": "When disaster strikes, how can we sincerely awaken the phoenix?<br><br> (Source: Douban, translated)<br><br> <i>Note: Episodes 67-69 of Cang Yuan Tu.</i>",
-      "links": [
-        {
-          "site": "Youku",
-          "url": "https://v.youku.com/v_show/id_XNjQ5NDkzMjk4MA==.html?s=adaec02f09f9469ab8d8",
-          "type": "STREAMING",
-          "language": null
-        }
-      ]
-    },
-    {
-      "id": "206857",
-      "title": {
-        "romaji": "Oshirimae Man: Fukkatsu no Oshirimae Teikoku",
-        "english": "",
-        "native": "おしり前マン～復活のおしり前帝国～"
-      },
-      "image": {
-        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206857-as3nDbOyIu7t.png",
-        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206857-as3nDbOyIu7t.png",
-        "banner": ""
-      },
-      "meta": {
-        "format": "MOVIE",
-        "status": "FINISHED",
-        "genres": [
-          "Comedy"
-        ],
-        "episodes": 1,
-        "durationMin": 78,
-        "studios": [
-          "Studio Outrigger"
-        ],
-        "siteUrl": "https://anilist.co/anime/206857"
-      },
-      "airing": {
-        "startDate": "2026-03-20",
-        "endDate": "2026-03-20",
-        "nextAiringEpisode": null
-      },
-      "description": "Maejiri, an otherwise ordinary office worker whose only unusual trait is that his butt is in the front, secretly lives a double life as the city's protector — Oshirimae Man. One day he discovers that a strange drug is spreading through the city which causes people's butts to move to the front. After infiltrating a pharmaceutical company, he uncovers the shocking \"Oshirimae Man Empire Revival Plan,\" led by a mysterious villain burning with vengeance. <br><br> Can Oshirimae Man stop him before all of humanity finds its butt… in the front? <br><br> (Source: YouTube, edited)",
-      "links": [
-        {
-          "site": "Official Site",
-          "url": "https://saigate.co.jp/oshirifront/",
-          "type": "INFO",
-          "language": "Japanese"
-        }
-      ]
-    },
-    {
       "id": "155331",
       "title": {
         "romaji": "Long Po Jiutian",
@@ -6828,6 +6794,46 @@
           "url": "https://v.youku.com/v_show/id_XNjUxNDMxMDQwOA==.html?s=babc1fef14f84645abf4",
           "type": "STREAMING",
           "language": null
+        }
+      ]
+    },
+    {
+      "id": "206857",
+      "title": {
+        "romaji": "Oshirimae Man: Fukkatsu no Oshirimae Teikoku",
+        "english": "",
+        "native": "おしり前マン～復活のおしり前帝国～"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206857-as3nDbOyIu7t.png",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206857-as3nDbOyIu7t.png",
+        "banner": ""
+      },
+      "meta": {
+        "format": "MOVIE",
+        "status": "FINISHED",
+        "genres": [
+          "Comedy"
+        ],
+        "episodes": 1,
+        "durationMin": 78,
+        "studios": [
+          "Studio Outrigger"
+        ],
+        "siteUrl": "https://anilist.co/anime/206857"
+      },
+      "airing": {
+        "startDate": "2026-03-20",
+        "endDate": "2026-03-20",
+        "nextAiringEpisode": null
+      },
+      "description": "Maejiri, an otherwise ordinary office worker whose only unusual trait is that his butt is in the front, secretly lives a double life as the city's protector — Oshirimae Man. One day he discovers that a strange drug is spreading through the city which causes people's butts to move to the front. After infiltrating a pharmaceutical company, he uncovers the shocking \"Oshirimae Man Empire Revival Plan,\" led by a mysterious villain burning with vengeance. <br><br> Can Oshirimae Man stop him before all of humanity finds its butt… in the front? <br><br> (Source: YouTube, edited)",
+      "links": [
+        {
+          "site": "Official Site",
+          "url": "https://saigate.co.jp/oshirifront/",
+          "type": "INFO",
+          "language": "Japanese"
         }
       ]
     },
