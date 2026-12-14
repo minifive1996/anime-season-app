@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:39:50.024Z",
+  "generatedAt": "2026-12-14T18:30:38.147Z",
   "source": {
     "name": "AniList GraphQL",
     "endpoint": "https://graphql.anilist.co",
@@ -4104,9 +4104,9 @@
         "startDate": "2026-02-01",
         "endDate": null,
         "nextAiringEpisode": {
-          "airingAtEpochSec": 1797118200,
-          "episode": 45,
-          "timeUntilAiringSec": 471011
+          "airingAtEpochSec": 1797723000,
+          "episode": 46,
+          "timeUntilAiringSec": 449962
         }
       },
       "description": "Anna Akechi is a second-year junior high student living in Makoto Mirai Town. On her 14th birthday, she has a chance encounter with a fairy named Pochitan, and a magical pendant caused her to travel back in time from 2027 to 1999! In the Makoto Mirai Town 28 years in the past, Anna meets Mikuru Kobayashi, a girl her age who wants to become a great detective.<br> <br> Meanwhile, people in town are in trouble as their prized possessions are being stolen from under their noses - the cause being a group of Phantom Thieves. To stop them, Anna and Mikuru turn into Precures! Maybe if they solve these mysteries, Anna can find her way back to her own time?<br> <br> (Source: Official Website, translated)",
@@ -4154,7 +4154,8 @@
         "status": "FINISHED",
         "genres": [
           "Comedy",
-          "Psychological"
+          "Psychological",
+          "Sci-Fi"
         ],
         "episodes": 1,
         "durationMin": 15,
@@ -4168,7 +4169,7 @@
         "endDate": "2026-02-21",
         "nextAiringEpisode": null
       },
-      "description": "A new short animation for the Evangelion series that debuted at the <i>“EVANGELION:30+；30th ANNIVERSARY OF EVANGELION” </i> fes. in Yokohama Arena.<br><br>",
+      "description": "A new short animation for the Evangelion series that debuted at the <i>“EVANGELION:30+；30th ANNIVERSARY OF EVANGELION” </i> fes. in Yokohama Arena.<br><br> Two Asuka Langleys from different timelines host a comedy stage show to celebrate the 30th anniversary of the Evangelion franchise and re-enact key scenes from the TV series and the films, hoping for Asuka Langley Souryuu to find the perfect ending to her story arc.<br><br> (Source: Anime News Network, edited)",
       "links": [
         {
           "site": "Twitter",
@@ -5002,53 +5003,6 @@
       ]
     },
     {
-      "id": "202419",
-      "title": {
-        "romaji": "Omae wa Mada Gunma wo Shiranai: Reiwa-ban",
-        "english": "You don't know Gunma yet.: Reiwa version",
-        "native": "お前はまだグンマを知らない～令和版～"
-      },
-      "image": {
-        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202419-BmPPSzsegbcv.png",
-        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx202419-BmPPSzsegbcv.png",
-        "banner": ""
-      },
-      "meta": {
-        "format": "TV_SHORT",
-        "status": "FINISHED",
-        "genres": [
-          "Comedy"
-        ],
-        "episodes": 12,
-        "durationMin": 6,
-        "studios": [
-          "Imagica Infos",
-          "Imageworks Studio"
-        ],
-        "siteUrl": "https://anilist.co/anime/202419"
-      },
-      "airing": {
-        "startDate": "2026-01-10",
-        "endDate": "2026-03-14",
-        "nextAiringEpisode": null
-      },
-      "description": "Light anime for <i>Omae wa Mada Gunma wo Shiranai</i>.",
-      "links": [
-        {
-          "site": "Official Site",
-          "url": "https://animationid.com/omagun/",
-          "type": "INFO",
-          "language": "Japanese"
-        },
-        {
-          "site": "YouTube",
-          "url": "https://www.youtube.com/playlist",
-          "type": "STREAMING",
-          "language": null
-        }
-      ]
-    },
-    {
       "id": "198749",
       "title": {
         "romaji": "Yi Ren Zhi Xia 6",
@@ -5097,6 +5051,53 @@
         {
           "site": "Tencent Video",
           "url": "https://v.qq.com/x/cover/mzc00200fobieel/r41002dwwh7.html",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
+      "id": "202419",
+      "title": {
+        "romaji": "Omae wa Mada Gunma wo Shiranai: Reiwa-ban",
+        "english": "You don't know Gunma yet.: Reiwa version",
+        "native": "お前はまだグンマを知らない～令和版～"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202419-BmPPSzsegbcv.png",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx202419-BmPPSzsegbcv.png",
+        "banner": ""
+      },
+      "meta": {
+        "format": "TV_SHORT",
+        "status": "FINISHED",
+        "genres": [
+          "Comedy"
+        ],
+        "episodes": 12,
+        "durationMin": 6,
+        "studios": [
+          "Imagica Infos",
+          "Imageworks Studio"
+        ],
+        "siteUrl": "https://anilist.co/anime/202419"
+      },
+      "airing": {
+        "startDate": "2026-01-10",
+        "endDate": "2026-03-14",
+        "nextAiringEpisode": null
+      },
+      "description": "Light anime for <i>Omae wa Mada Gunma wo Shiranai</i>.",
+      "links": [
+        {
+          "site": "Official Site",
+          "url": "https://animationid.com/omagun/",
+          "type": "INFO",
+          "language": "Japanese"
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist",
           "type": "STREAMING",
           "language": null
         }
@@ -5508,9 +5509,9 @@
         "startDate": "2025-12-22",
         "endDate": null,
         "nextAiringEpisode": {
-          "airingAtEpochSec": 1796770800,
-          "episode": 49,
-          "timeUntilAiringSec": 123611
+          "airingAtEpochSec": 1797375600,
+          "episode": 50,
+          "timeUntilAiringSec": 102562
         }
       },
       "description": "Shark Meow is an orange tabby kitty who wears a shark suit.<br> A little clumsy and always taking things at their own cozy pace,<br> but every day with their best kitty friends — and the rescued baby kitty, Little Meow —<br> is filled with unexpected little mishaps and sweet adventures.<br><br> A sunny warm spot in the park, the sparkle of the sea,<br> steam rising from freshly roasted sweet potatoes,<br> the fluttery feeling of the first snowfall…<br> These small everyday moments fill their world with warmth and delight. <br><br> You can’t help but smile and think, “So true!”<br> A soft and snuggly kitty anime that brings joy to everyday moments.<br> <br> (Source: QTORY Channel)",
@@ -5620,60 +5621,6 @@
       ]
     },
     {
-      "id": "185870",
-      "title": {
-        "romaji": "Cheng He Titong 2",
-        "english": "How Dare You!? 2nd Season",
-        "native": "成何体统 第2季"
-      },
-      "image": {
-        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185870-PMMZJDQ7vU2Q.jpg",
-        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185870-PMMZJDQ7vU2Q.jpg",
-        "banner": ""
-      },
-      "meta": {
-        "format": "ONA",
-        "status": "FINISHED",
-        "genres": [
-          "Comedy",
-          "Fantasy",
-          "Romance"
-        ],
-        "episodes": 24,
-        "durationMin": 23,
-        "studios": [
-          "Shengying Animation"
-        ],
-        "siteUrl": "https://anilist.co/anime/185870"
-      },
-      "airing": {
-        "startDate": "2026-01-25",
-        "endDate": "2026-06-21",
-        "nextAiringEpisode": null
-      },
-      "description": "Second season of <i>Cheng He Titong</i>.",
-      "links": [
-        {
-          "site": "iQIYI",
-          "url": "https://www.iqiyi.com/v_im6mb751qc.html?vfrm=pcw_album_auto",
-          "type": "STREAMING",
-          "language": null
-        },
-        {
-          "site": "Weibo",
-          "url": "https://weibo.com/u/7608458497",
-          "type": "SOCIAL",
-          "language": "Chinese"
-        },
-        {
-          "site": "iQ",
-          "url": "https://www.iq.com/album/how-dare-you-season-2-2026-1f8efhouge5?lang=en_us",
-          "type": "STREAMING",
-          "language": null
-        }
-      ]
-    },
-    {
       "id": "198368",
       "title": {
         "romaji": "Doraemon: Shin Nobita no Kaitei Kiganjou",
@@ -5732,6 +5679,60 @@
         {
           "site": "YouTube",
           "url": "https://www.youtube.com/user/DoraemonTheMovie",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
+      "id": "185870",
+      "title": {
+        "romaji": "Cheng He Titong 2",
+        "english": "How Dare You!? 2nd Season",
+        "native": "成何体统 第2季"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185870-PMMZJDQ7vU2Q.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185870-PMMZJDQ7vU2Q.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Comedy",
+          "Fantasy",
+          "Romance"
+        ],
+        "episodes": 24,
+        "durationMin": 23,
+        "studios": [
+          "Shengying Animation"
+        ],
+        "siteUrl": "https://anilist.co/anime/185870"
+      },
+      "airing": {
+        "startDate": "2026-01-25",
+        "endDate": "2026-06-21",
+        "nextAiringEpisode": null
+      },
+      "description": "Second season of <i>Cheng He Titong</i>.",
+      "links": [
+        {
+          "site": "iQIYI",
+          "url": "https://www.iqiyi.com/v_im6mb751qc.html?vfrm=pcw_album_auto",
+          "type": "STREAMING",
+          "language": null
+        },
+        {
+          "site": "Weibo",
+          "url": "https://weibo.com/u/7608458497",
+          "type": "SOCIAL",
+          "language": "Chinese"
+        },
+        {
+          "site": "iQ",
+          "url": "https://www.iq.com/album/how-dare-you-season-2-2026-1f8efhouge5?lang=en_us",
           "type": "STREAMING",
           "language": null
         }
@@ -6545,6 +6546,48 @@
       ]
     },
     {
+      "id": "213663",
+      "title": {
+        "romaji": "Cang Yuan Tu Qianzhuan: Dongning Fu de Xiatian",
+        "english": "",
+        "native": "沧元图前传 东宁府的夏天"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213663-97K7V8EpIlcA.jpg",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213663-97K7V8EpIlcA.jpg",
+        "banner": ""
+      },
+      "meta": {
+        "format": "ONA",
+        "status": "FINISHED",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "episodes": 3,
+        "durationMin": 22,
+        "studios": [
+          "Shenman Entertainment"
+        ],
+        "siteUrl": "https://anilist.co/anime/213663"
+      },
+      "airing": {
+        "startDate": "2026-03-13",
+        "endDate": "2026-03-27",
+        "nextAiringEpisode": null
+      },
+      "description": "When disaster strikes, how can we sincerely awaken the phoenix?<br><br> (Source: Douban, translated)<br><br> <i>Note: Episodes 67-69 of Cang Yuan Tu.</i>",
+      "links": [
+        {
+          "site": "Youku",
+          "url": "https://v.youku.com/v_show/id_XNjQ5NDkzMjk4MA==.html?s=adaec02f09f9469ab8d8",
+          "type": "STREAMING",
+          "language": null
+        }
+      ]
+    },
+    {
       "id": "199366",
       "title": {
         "romaji": "Zhongguo Qitan 2",
@@ -6593,48 +6636,6 @@
           "url": "https://weibo.com/u/7783371000",
           "type": "SOCIAL",
           "language": "Chinese"
-        }
-      ]
-    },
-    {
-      "id": "213663",
-      "title": {
-        "romaji": "Cang Yuan Tu Qianzhuan: Dongning Fu de Xiatian",
-        "english": "",
-        "native": "沧元图前传 东宁府的夏天"
-      },
-      "image": {
-        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213663-97K7V8EpIlcA.jpg",
-        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213663-97K7V8EpIlcA.jpg",
-        "banner": ""
-      },
-      "meta": {
-        "format": "ONA",
-        "status": "FINISHED",
-        "genres": [
-          "Action",
-          "Adventure",
-          "Fantasy"
-        ],
-        "episodes": 3,
-        "durationMin": 22,
-        "studios": [
-          "Shenman Entertainment"
-        ],
-        "siteUrl": "https://anilist.co/anime/213663"
-      },
-      "airing": {
-        "startDate": "2026-03-13",
-        "endDate": "2026-03-27",
-        "nextAiringEpisode": null
-      },
-      "description": "When disaster strikes, how can we sincerely awaken the phoenix?<br><br> (Source: Douban, translated)<br><br> <i>Note: Episodes 67-69 of Cang Yuan Tu.</i>",
-      "links": [
-        {
-          "site": "Youku",
-          "url": "https://v.youku.com/v_show/id_XNjQ5NDkzMjk4MA==.html?s=adaec02f09f9469ab8d8",
-          "type": "STREAMING",
-          "language": null
         }
       ]
     },
@@ -6751,6 +6752,46 @@
       ]
     },
     {
+      "id": "206857",
+      "title": {
+        "romaji": "Oshirimae Man: Fukkatsu no Oshirimae Teikoku",
+        "english": "",
+        "native": "おしり前マン～復活のおしり前帝国～"
+      },
+      "image": {
+        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206857-as3nDbOyIu7t.png",
+        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206857-as3nDbOyIu7t.png",
+        "banner": ""
+      },
+      "meta": {
+        "format": "MOVIE",
+        "status": "FINISHED",
+        "genres": [
+          "Comedy"
+        ],
+        "episodes": 1,
+        "durationMin": 78,
+        "studios": [
+          "Studio Outrigger"
+        ],
+        "siteUrl": "https://anilist.co/anime/206857"
+      },
+      "airing": {
+        "startDate": "2026-03-20",
+        "endDate": "2026-03-20",
+        "nextAiringEpisode": null
+      },
+      "description": "Maejiri, an otherwise ordinary office worker whose only unusual trait is that his butt is in the front, secretly lives a double life as the city's protector — Oshirimae Man. One day he discovers that a strange drug is spreading through the city which causes people's butts to move to the front. After infiltrating a pharmaceutical company, he uncovers the shocking \"Oshirimae Man Empire Revival Plan,\" led by a mysterious villain burning with vengeance. <br><br> Can Oshirimae Man stop him before all of humanity finds its butt… in the front? <br><br> (Source: YouTube, edited)",
+      "links": [
+        {
+          "site": "Official Site",
+          "url": "https://saigate.co.jp/oshirifront/",
+          "type": "INFO",
+          "language": "Japanese"
+        }
+      ]
+    },
+    {
       "id": "155331",
       "title": {
         "romaji": "Long Po Jiutian",
@@ -6794,46 +6835,6 @@
           "url": "https://v.youku.com/v_show/id_XNjUxNDMxMDQwOA==.html?s=babc1fef14f84645abf4",
           "type": "STREAMING",
           "language": null
-        }
-      ]
-    },
-    {
-      "id": "206857",
-      "title": {
-        "romaji": "Oshirimae Man: Fukkatsu no Oshirimae Teikoku",
-        "english": "",
-        "native": "おしり前マン～復活のおしり前帝国～"
-      },
-      "image": {
-        "coverLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206857-as3nDbOyIu7t.png",
-        "coverMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206857-as3nDbOyIu7t.png",
-        "banner": ""
-      },
-      "meta": {
-        "format": "MOVIE",
-        "status": "FINISHED",
-        "genres": [
-          "Comedy"
-        ],
-        "episodes": 1,
-        "durationMin": 78,
-        "studios": [
-          "Studio Outrigger"
-        ],
-        "siteUrl": "https://anilist.co/anime/206857"
-      },
-      "airing": {
-        "startDate": "2026-03-20",
-        "endDate": "2026-03-20",
-        "nextAiringEpisode": null
-      },
-      "description": "Maejiri, an otherwise ordinary office worker whose only unusual trait is that his butt is in the front, secretly lives a double life as the city's protector — Oshirimae Man. One day he discovers that a strange drug is spreading through the city which causes people's butts to move to the front. After infiltrating a pharmaceutical company, he uncovers the shocking \"Oshirimae Man Empire Revival Plan,\" led by a mysterious villain burning with vengeance. <br><br> Can Oshirimae Man stop him before all of humanity finds its butt… in the front? <br><br> (Source: YouTube, edited)",
-      "links": [
-        {
-          "site": "Official Site",
-          "url": "https://saigate.co.jp/oshirifront/",
-          "type": "INFO",
-          "language": "Japanese"
         }
       ]
     },
